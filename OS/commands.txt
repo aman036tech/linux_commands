@@ -1,0 +1,2 @@
+echo "hello i am using the linux right now brother  "
+This is not an empty file brother 
